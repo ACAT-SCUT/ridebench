@@ -6,6 +6,8 @@ Welcome to the official repository of the RideBench paper: "[RideBench: A Large-
 
 ## Updates
 
+🚩 **News** (2026.12): RideBench has been accepted to **ICLR 2027**!
+
 🚩 **News** (2026.10): Our paper and benchmark code are now publicly available. The **Ride-Hailing** dataset is available through [DiDi's open data platform](https://outreach.didichuxing.com/opendata/datasets).
 
 ## Introduction
